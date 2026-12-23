@@ -1,0 +1,8 @@
+{
+  "name": "Pixel Rider",
+  "description": "Pixel Art Idle Turn-Based RPG featuring 20 collectible riders, 5-state pixel sprite animations, 3-hero tactical teams, and boss battles for iPad, iPhone, and Desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

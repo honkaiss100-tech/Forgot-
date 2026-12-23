@@ -1,0 +1,507 @@
+{
+  "character": "Kamen Rider Ghost (Ore Damashii)",
+  "characterId": "PR-018",
+  "sourceSheets": [
+    "/assets/aistudio/IMG_3189_69c9b954.png",
+    "/assets/aistudio/IMG_3190_ceef8406.png"
+  ],
+  "nativeReference": "Ex-Aid (IDLE height 64px)",
+  "scaleFactor": 0.257028,
+  "scalingMethod": "nearest-neighbor",
+  "smoothing": false,
+  "poses": {
+    "ghost_idle": {
+      "file": "/assets/ghost/poses/ghost_idle.png",
+      "label": "01 IDLE (GHOST STANCE)",
+      "width": 41,
+      "height": 64,
+      "pivotX": 19,
+      "pivotY": 63,
+      "airborne": false,
+      "sourceBox": [
+        84,
+        100,
+        270,
+        356
+      ],
+      "sourceBodyBox": [
+        98,
+        104,
+        256,
+        351
+      ]
+    },
+    "ghost_run": {
+      "file": "/assets/ghost/poses/ghost_run.png",
+      "label": "02 RUN / SPECTRAL DASH",
+      "width": 52,
+      "height": 60,
+      "pivotX": 39,
+      "pivotY": 59,
+      "airborne": false,
+      "sourceBox": [
+        306,
+        104,
+        582,
+        356
+      ],
+      "sourceBodyBox": [
+        367,
+        116,
+        569,
+        350
+      ]
+    },
+    "ghost_atk_blade": {
+      "file": "/assets/ghost/poses/ghost_atk_blade.png",
+      "label": "03 GAN GUN SABER (BLADE)",
+      "width": 67,
+      "height": 63,
+      "pivotX": 21,
+      "pivotY": 62,
+      "airborne": false,
+      "sourceBox": [
+        640,
+        96,
+        940,
+        356
+      ],
+      "sourceBodyBox": [
+        652,
+        103,
+        912,
+        351
+      ]
+    },
+    "ghost_atk_gun": {
+      "file": "/assets/ghost/poses/ghost_atk_gun.png",
+      "label": "04 GAN GUN SABER (GUN)",
+      "width": 61,
+      "height": 62,
+      "pivotX": 20,
+      "pivotY": 61,
+      "airborne": false,
+      "sourceBox": [
+        968,
+        100,
+        1316,
+        356
+      ],
+      "sourceBodyBox": [
+        981,
+        111,
+        1217,
+        351
+      ]
+    },
+    "ghost_dodge": {
+      "file": "/assets/ghost/poses/ghost_dodge.png",
+      "label": "05 SPECTRAL DODGE",
+      "width": 45,
+      "height": 64,
+      "pivotX": 19,
+      "pivotY": 63,
+      "airborne": false,
+      "sourceBox": [
+        84,
+        428,
+        344,
+        696
+      ],
+      "sourceBodyBox": [
+        99,
+        441,
+        274,
+        690
+      ]
+    },
+    "ghost_hurt": {
+      "file": "/assets/ghost/poses/ghost_hurt.png",
+      "label": "06 HURT",
+      "width": 49,
+      "height": 66,
+      "pivotX": 19,
+      "pivotY": 65,
+      "airborne": false,
+      "sourceBox": [
+        404,
+        424,
+        622,
+        696
+      ],
+      "sourceBodyBox": [
+        419,
+        433,
+        609,
+        690
+      ]
+    },
+    "ghost_prep": {
+      "file": "/assets/ghost/poses/ghost_prep.png",
+      "label": "07 OMEGA DRIVE PREP",
+      "width": 35,
+      "height": 67,
+      "pivotX": 17,
+      "pivotY": 66,
+      "airborne": false,
+      "sourceBox": [
+        684,
+        424,
+        906,
+        696
+      ],
+      "sourceBodyBox": [
+        728,
+        431,
+        862,
+        690
+      ]
+    },
+    "ghost_omega_kick": {
+      "file": "/assets/ghost/poses/ghost_omega_kick.png",
+      "label": "08 OMEGA DRIVE (KICK)",
+      "width": 68,
+      "height": 55,
+      "pivotX": 34,
+      "pivotY": 28,
+      "airborne": true,
+      "sourceBox": [
+        958,
+        420,
+        1272,
+        668
+      ],
+      "sourceBodyBox": [
+        972,
+        425,
+        1235,
+        638
+      ]
+    }
+  },
+  "finisher": {
+    "ghost_finisher_01_driver": {
+      "file": "/assets/ghost/finisher/ghost_finisher_01_driver.png",
+      "label": "01 DRIVER ACTIVATION",
+      "width": 45,
+      "height": 64,
+      "pivotX": 19,
+      "pivotY": 63,
+      "airborne": false,
+      "sourceBox": [
+        84,
+        94,
+        288,
+        356
+      ],
+      "sourceBodyBox": [
+        100,
+        104,
+        276,
+        351
+      ]
+    },
+    "ghost_finisher_02_init": {
+      "file": "/assets/ghost/finisher/ghost_finisher_02_init.png",
+      "label": "02 OMEGA DRIVE INIT",
+      "width": 40,
+      "height": 58,
+      "pivotX": 19,
+      "pivotY": 57,
+      "airborne": false,
+      "sourceBox": [
+        374,
+        100,
+        638,
+        356
+      ],
+      "sourceBodyBox": [
+        431,
+        129,
+        589,
+        353
+      ]
+    },
+    "ghost_finisher_03_ascension": {
+      "file": "/assets/ghost/finisher/ghost_finisher_03_ascension.png",
+      "label": "03 SPECTRAL ASCENSION",
+      "width": 47,
+      "height": 68,
+      "pivotX": 24,
+      "pivotY": 34,
+      "airborne": true,
+      "sourceBox": [
+        716,
+        82,
+        942,
+        354
+      ],
+      "sourceBodyBox": [
+        740,
+        85,
+        920,
+        349
+      ]
+    },
+    "ghost_finisher_04_kick_prep": {
+      "file": "/assets/ghost/finisher/ghost_finisher_04_kick_prep.png",
+      "label": "04 KICK PREPARATION",
+      "width": 48,
+      "height": 53,
+      "pivotX": 24,
+      "pivotY": 27,
+      "airborne": true,
+      "sourceBox": [
+        992,
+        86,
+        1272,
+        344
+      ],
+      "sourceBodyBox": [
+        1072,
+        99,
+        1258,
+        312
+      ]
+    },
+    "ghost_finisher_05_kick": {
+      "file": "/assets/ghost/finisher/ghost_finisher_05_kick.png",
+      "label": "05 OMEGA DRIVE KICK",
+      "width": 51,
+      "height": 52,
+      "pivotX": 26,
+      "pivotY": 26,
+      "airborne": true,
+      "sourceBox": [
+        40,
+        424,
+        326,
+        688
+      ],
+      "sourceBodyBox": [
+        111,
+        442,
+        310,
+        647
+      ]
+    },
+    "ghost_finisher_06_impact": {
+      "file": "/assets/ghost/finisher/ghost_finisher_06_impact.png",
+      "label": "06 SPECTRAL IMPACT",
+      "width": 45,
+      "height": 51,
+      "pivotX": 23,
+      "pivotY": 26,
+      "airborne": true,
+      "sourceBox": [
+        346,
+        428,
+        672,
+        690
+      ],
+      "sourceBodyBox": [
+        393,
+        446,
+        566,
+        643
+      ]
+    },
+    "ghost_finisher_07_recovery": {
+      "file": "/assets/ghost/finisher/ghost_finisher_07_recovery.png",
+      "label": "07 RECOVERY",
+      "width": 47,
+      "height": 68,
+      "pivotX": 24,
+      "pivotY": 34,
+      "airborne": true,
+      "sourceBox": [
+        720,
+        416,
+        948,
+        698
+      ],
+      "sourceBodyBox": [
+        743,
+        420,
+        923,
+        688
+      ]
+    },
+    "ghost_finisher_08_ending": {
+      "file": "/assets/ghost/finisher/ghost_finisher_08_ending.png",
+      "label": "08 ENDING POSE",
+      "width": 32,
+      "height": 67,
+      "pivotX": 16,
+      "pivotY": 66,
+      "airborne": false,
+      "sourceBox": [
+        1068,
+        416,
+        1242,
+        698
+      ],
+      "sourceBodyBox": [
+        1091,
+        425,
+        1213,
+        690
+      ]
+    }
+  },
+  "vfx": {
+    "vfx_dash_afterimage": {
+      "file": "/assets/ghost/vfx/vfx_dash_afterimage.png",
+      "label": "Spectral Dash Afterimage",
+      "sourcePose": "ghost_run",
+      "width": 44,
+      "height": 56,
+      "anchorDx": -51,
+      "anchorDy": -57
+    },
+    "vfx_blade_slash": {
+      "file": "/assets/ghost/vfx/vfx_blade_slash.png",
+      "label": "Gan Gun Saber Slash Arc",
+      "sourcePose": "ghost_atk_blade",
+      "width": 30,
+      "height": 47,
+      "anchorDx": 19,
+      "anchorDy": -63
+    },
+    "vfx_gun_muzzle": {
+      "file": "/assets/ghost/vfx/vfx_gun_muzzle.png",
+      "label": "Gun Mode Muzzle Flash",
+      "sourcePose": "ghost_atk_gun",
+      "width": 9,
+      "height": 15,
+      "anchorDx": 42,
+      "anchorDy": -49
+    },
+    "vfx_gun_projectile": {
+      "file": "/assets/ghost/vfx/vfx_gun_projectile.png",
+      "label": "Spiritual Energy Bolt",
+      "sourcePose": "ghost_atk_gun",
+      "width": 16,
+      "height": 10,
+      "anchorDx": 47,
+      "anchorDy": -44
+    },
+    "vfx_dodge_afterimage": {
+      "file": "/assets/ghost/vfx/vfx_dodge_afterimage.png",
+      "label": "Spectral Dodge Afterimage",
+      "sourcePose": "ghost_dodge",
+      "width": 33,
+      "height": 62,
+      "anchorDx": 8,
+      "anchorDy": -62
+    },
+    "vfx_hurt_spikes": {
+      "file": "/assets/ghost/vfx/vfx_hurt_spikes.png",
+      "label": "Hurt Impact Spikes",
+      "sourcePose": "ghost_hurt",
+      "width": 12,
+      "height": 24,
+      "anchorDx": 7,
+      "anchorDy": -54
+    },
+    "vfx_prep_rings": {
+      "file": "/assets/ghost/vfx/vfx_prep_rings.png",
+      "label": "Ghost Driver Prep Rings",
+      "sourcePose": "ghost_prep",
+      "width": 50,
+      "height": 21,
+      "anchorDx": -25,
+      "anchorDy": -39
+    },
+    "vfx_kick_flame_sheet1": {
+      "file": "/assets/ghost/vfx/vfx_kick_flame_sheet1.png",
+      "label": "Omega Drive Flame Trail",
+      "sourcePose": "ghost_omega_kick",
+      "width": 32,
+      "height": 29,
+      "anchorDx": 5,
+      "anchorDy": 0
+    },
+    "vfx_driver_pulse": {
+      "file": "/assets/ghost/vfx/vfx_driver_pulse.png",
+      "label": "Ghost Driver Energy Pulse",
+      "sourcePose": "ghost_finisher_01_driver",
+      "width": 41,
+      "height": 13,
+      "anchorDx": -21,
+      "anchorDy": -30
+    },
+    "vfx_init_eye_aura": {
+      "file": "/assets/ghost/vfx/vfx_init_eye_aura.png",
+      "label": "Spectral Eye & Charge Aura",
+      "sourcePose": "ghost_finisher_02_init",
+      "width": 60,
+      "height": 54,
+      "anchorDx": -29,
+      "anchorDy": -53
+    },
+    "vfx_ascension_aura": {
+      "file": "/assets/ghost/vfx/vfx_ascension_aura.png",
+      "label": "Ascension Spectral Glow",
+      "sourcePose": "ghost_finisher_03_ascension",
+      "width": 48,
+      "height": 67,
+      "anchorDx": -25,
+      "anchorDy": -35
+    },
+    "vfx_kick_prep_flame": {
+      "file": "/assets/ghost/vfx/vfx_kick_prep_flame.png",
+      "label": "Kick Charge Boot Flame",
+      "sourcePose": "ghost_finisher_04_kick_prep",
+      "width": 32,
+      "height": 37,
+      "anchorDx": -39,
+      "anchorDy": -7
+    },
+    "vfx_kick_trail": {
+      "file": "/assets/ghost/vfx/vfx_kick_trail.png",
+      "label": "Omega Drive Flame Trail",
+      "sourcePose": "ghost_finisher_05_kick",
+      "width": 32,
+      "height": 35,
+      "anchorDx": -40,
+      "anchorDy": -2
+    },
+    "vfx_impact_afterimage": {
+      "file": "/assets/ghost/vfx/vfx_impact_afterimage.png",
+      "label": "Impact Spectral Afterimage",
+      "sourcePose": "ghost_finisher_06_impact",
+      "width": 33,
+      "height": 50,
+      "anchorDx": -30,
+      "anchorDy": -23
+    },
+    "vfx_impact_burst_ring": {
+      "file": "/assets/ghost/vfx/vfx_impact_burst_ring.png",
+      "label": "Omega Drive Impact Ring",
+      "sourcePose": "ghost_finisher_06_impact",
+      "width": 32,
+      "height": 41,
+      "anchorDx": 11,
+      "anchorDy": -10
+    },
+    "vfx_recovery_wisps": {
+      "file": "/assets/ghost/vfx/vfx_recovery_wisps.png",
+      "label": "Dissipating Spectral Wisps",
+      "sourcePose": "ghost_finisher_07_recovery",
+      "width": 43,
+      "height": 48,
+      "anchorDx": -23,
+      "anchorDy": -30
+    },
+    "vfx_ending_sparks": {
+      "file": "/assets/ghost/vfx/vfx_ending_sparks.png",
+      "label": "Spiritual Ember Sparks",
+      "sourcePose": "ghost_finisher_08_ending",
+      "width": 39,
+      "height": 36,
+      "anchorDx": -20,
+      "anchorDy": -50
+    }
+  }
+}

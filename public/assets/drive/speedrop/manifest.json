@@ -1,0 +1,578 @@
+{
+  "character": "Kamen Rider Drive Type Speed",
+  "finisher": "SPEEDROP (スピードロップ)",
+  "driveFrames": [
+    {
+      "index": 0,
+      "col": 0,
+      "row": 0,
+      "file": "/assets/drive/speedrop/drive_00.png",
+      "width": 56,
+      "height": 83,
+      "pivotX": 27,
+      "pivotY": 82
+    },
+    {
+      "index": 1,
+      "col": 1,
+      "row": 0,
+      "file": "/assets/drive/speedrop/drive_01.png",
+      "width": 53,
+      "height": 83,
+      "pivotX": 28,
+      "pivotY": 82
+    },
+    {
+      "index": 2,
+      "col": 2,
+      "row": 0,
+      "file": "/assets/drive/speedrop/drive_02.png",
+      "width": 52,
+      "height": 83,
+      "pivotX": 23,
+      "pivotY": 82
+    },
+    {
+      "index": 3,
+      "col": 3,
+      "row": 0,
+      "file": "/assets/drive/speedrop/drive_03.png",
+      "width": 60,
+      "height": 71,
+      "pivotX": 23,
+      "pivotY": 70
+    },
+    {
+      "index": 4,
+      "col": 4,
+      "row": 0,
+      "file": "/assets/drive/speedrop/drive_04.png",
+      "width": 62,
+      "height": 71,
+      "pivotX": 25,
+      "pivotY": 70
+    },
+    {
+      "index": 5,
+      "col": 5,
+      "row": 0,
+      "file": "/assets/drive/speedrop/drive_05.png",
+      "width": 68,
+      "height": 72,
+      "pivotX": 21,
+      "pivotY": 71
+    },
+    {
+      "index": 6,
+      "col": 0,
+      "row": 1,
+      "file": "/assets/drive/speedrop/drive_06.png",
+      "width": 64,
+      "height": 76,
+      "pivotX": 40,
+      "pivotY": 75
+    },
+    {
+      "index": 7,
+      "col": 1,
+      "row": 1,
+      "file": "/assets/drive/speedrop/drive_07.png",
+      "width": 65,
+      "height": 77,
+      "pivotX": 14,
+      "pivotY": 76
+    },
+    {
+      "index": 8,
+      "col": 2,
+      "row": 1,
+      "file": "/assets/drive/speedrop/drive_08.png",
+      "width": 61,
+      "height": 76,
+      "pivotX": 18,
+      "pivotY": 75
+    },
+    {
+      "index": 9,
+      "col": 3,
+      "row": 1,
+      "file": "/assets/drive/speedrop/drive_09.png",
+      "width": 63,
+      "height": 76,
+      "pivotX": 14,
+      "pivotY": 75
+    },
+    {
+      "index": 10,
+      "col": 4,
+      "row": 1,
+      "file": "/assets/drive/speedrop/drive_10.png",
+      "width": 60,
+      "height": 76,
+      "pivotX": 9,
+      "pivotY": 75
+    },
+    {
+      "index": 11,
+      "col": 5,
+      "row": 1,
+      "file": "/assets/drive/speedrop/drive_11.png",
+      "width": 50,
+      "height": 71,
+      "pivotX": 21,
+      "pivotY": 70
+    },
+    {
+      "index": 12,
+      "col": 0,
+      "row": 2,
+      "file": "/assets/drive/speedrop/drive_12.png",
+      "width": 56,
+      "height": 80,
+      "pivotX": 26,
+      "pivotY": 79
+    },
+    {
+      "index": 13,
+      "col": 1,
+      "row": 2,
+      "file": "/assets/drive/speedrop/drive_13.png",
+      "width": 60,
+      "height": 86,
+      "pivotX": 12,
+      "pivotY": 85
+    },
+    {
+      "index": 14,
+      "col": 2,
+      "row": 2,
+      "file": "/assets/drive/speedrop/drive_14.png",
+      "width": 61,
+      "height": 83,
+      "pivotX": 51,
+      "pivotY": 82
+    },
+    {
+      "index": 15,
+      "col": 3,
+      "row": 2,
+      "file": "/assets/drive/speedrop/drive_15.png",
+      "width": 77,
+      "height": 72,
+      "pivotX": 40,
+      "pivotY": 71
+    },
+    {
+      "index": 16,
+      "col": 4,
+      "row": 2,
+      "file": "/assets/drive/speedrop/drive_16.png",
+      "width": 76,
+      "height": 71,
+      "pivotX": 33,
+      "pivotY": 70
+    },
+    {
+      "index": 17,
+      "col": 5,
+      "row": 2,
+      "file": "/assets/drive/speedrop/drive_17.png",
+      "width": 85,
+      "height": 70,
+      "pivotX": 43,
+      "pivotY": 69
+    },
+    {
+      "index": 18,
+      "col": 0,
+      "row": 3,
+      "file": "/assets/drive/speedrop/drive_18.png",
+      "width": 68,
+      "height": 74,
+      "pivotX": 14,
+      "pivotY": 73
+    },
+    {
+      "index": 19,
+      "col": 1,
+      "row": 3,
+      "file": "/assets/drive/speedrop/drive_19.png",
+      "width": 79,
+      "height": 68,
+      "pivotX": 34,
+      "pivotY": 67
+    },
+    {
+      "index": 20,
+      "col": 2,
+      "row": 3,
+      "file": "/assets/drive/speedrop/drive_20.png",
+      "width": 84,
+      "height": 68,
+      "pivotX": 37,
+      "pivotY": 67
+    },
+    {
+      "index": 21,
+      "col": 3,
+      "row": 3,
+      "file": "/assets/drive/speedrop/drive_21.png",
+      "width": 70,
+      "height": 76,
+      "pivotX": 21,
+      "pivotY": 75
+    },
+    {
+      "index": 22,
+      "col": 4,
+      "row": 3,
+      "file": "/assets/drive/speedrop/drive_22.png",
+      "width": 56,
+      "height": 80,
+      "pivotX": 24,
+      "pivotY": 79
+    },
+    {
+      "index": 23,
+      "col": 5,
+      "row": 3,
+      "file": "/assets/drive/speedrop/drive_23.png",
+      "width": 56,
+      "height": 83,
+      "pivotX": 29,
+      "pivotY": 82
+    }
+  ],
+  "carFrames": [
+    {
+      "index": 0,
+      "col": 0,
+      "row": 0,
+      "file": "/assets/drive/speedrop/tridoron_00.png",
+      "width": 110,
+      "height": 71,
+      "pivotX": 55,
+      "pivotY": 69
+    },
+    {
+      "index": 1,
+      "col": 1,
+      "row": 0,
+      "file": "/assets/drive/speedrop/tridoron_01.png",
+      "width": 76,
+      "height": 69,
+      "pivotX": 38,
+      "pivotY": 67
+    },
+    {
+      "index": 2,
+      "col": 2,
+      "row": 0,
+      "file": "/assets/drive/speedrop/tridoron_02.png",
+      "width": 110,
+      "height": 40,
+      "pivotX": 55,
+      "pivotY": 38
+    },
+    {
+      "index": 3,
+      "col": 3,
+      "row": 0,
+      "file": "/assets/drive/speedrop/tridoron_03.png",
+      "width": 110,
+      "height": 40,
+      "pivotX": 55,
+      "pivotY": 38
+    },
+    {
+      "index": 4,
+      "col": 4,
+      "row": 0,
+      "file": "/assets/drive/speedrop/tridoron_04.png",
+      "width": 107,
+      "height": 54,
+      "pivotX": 54,
+      "pivotY": 52
+    },
+    {
+      "index": 5,
+      "col": 5,
+      "row": 0,
+      "file": "/assets/drive/speedrop/tridoron_05.png",
+      "width": 81,
+      "height": 55,
+      "pivotX": 41,
+      "pivotY": 53
+    },
+    {
+      "index": 6,
+      "col": 0,
+      "row": 1,
+      "file": "/assets/drive/speedrop/tridoron_06.png",
+      "width": 106,
+      "height": 65,
+      "pivotX": 53,
+      "pivotY": 63
+    },
+    {
+      "index": 7,
+      "col": 1,
+      "row": 1,
+      "file": "/assets/drive/speedrop/tridoron_07.png",
+      "width": 105,
+      "height": 63,
+      "pivotX": 53,
+      "pivotY": 61
+    },
+    {
+      "index": 8,
+      "col": 2,
+      "row": 1,
+      "file": "/assets/drive/speedrop/tridoron_08.png",
+      "width": 108,
+      "height": 60,
+      "pivotX": 54,
+      "pivotY": 58
+    },
+    {
+      "index": 9,
+      "col": 3,
+      "row": 1,
+      "file": "/assets/drive/speedrop/tridoron_09.png",
+      "width": 109,
+      "height": 54,
+      "pivotX": 55,
+      "pivotY": 52
+    },
+    {
+      "index": 10,
+      "col": 4,
+      "row": 1,
+      "file": "/assets/drive/speedrop/tridoron_10.png",
+      "width": 110,
+      "height": 53,
+      "pivotX": 55,
+      "pivotY": 51
+    },
+    {
+      "index": 11,
+      "col": 5,
+      "row": 1,
+      "file": "/assets/drive/speedrop/tridoron_11.png",
+      "width": 110,
+      "height": 55,
+      "pivotX": 55,
+      "pivotY": 53
+    },
+    {
+      "index": 12,
+      "col": 0,
+      "row": 2,
+      "file": "/assets/drive/speedrop/tridoron_12.png",
+      "width": 105,
+      "height": 71,
+      "pivotX": 53,
+      "pivotY": 69
+    },
+    {
+      "index": 13,
+      "col": 1,
+      "row": 2,
+      "file": "/assets/drive/speedrop/tridoron_13.png",
+      "width": 106,
+      "height": 71,
+      "pivotX": 53,
+      "pivotY": 69
+    },
+    {
+      "index": 14,
+      "col": 2,
+      "row": 2,
+      "file": "/assets/drive/speedrop/tridoron_14.png",
+      "width": 109,
+      "height": 60,
+      "pivotX": 55,
+      "pivotY": 58
+    },
+    {
+      "index": 15,
+      "col": 3,
+      "row": 2,
+      "file": "/assets/drive/speedrop/tridoron_15.png",
+      "width": 109,
+      "height": 61,
+      "pivotX": 55,
+      "pivotY": 59
+    },
+    {
+      "index": 16,
+      "col": 4,
+      "row": 2,
+      "file": "/assets/drive/speedrop/tridoron_16.png",
+      "width": 108,
+      "height": 52,
+      "pivotX": 54,
+      "pivotY": 50
+    },
+    {
+      "index": 17,
+      "col": 5,
+      "row": 2,
+      "file": "/assets/drive/speedrop/tridoron_17.png",
+      "width": 107,
+      "height": 72,
+      "pivotX": 54,
+      "pivotY": 70
+    },
+    {
+      "index": 18,
+      "col": 0,
+      "row": 3,
+      "file": "/assets/drive/speedrop/tridoron_18.png",
+      "width": 110,
+      "height": 73,
+      "pivotX": 55,
+      "pivotY": 71
+    },
+    {
+      "index": 19,
+      "col": 1,
+      "row": 3,
+      "file": "/assets/drive/speedrop/tridoron_19.png",
+      "width": 110,
+      "height": 77,
+      "pivotX": 55,
+      "pivotY": 75
+    },
+    {
+      "index": 20,
+      "col": 2,
+      "row": 3,
+      "file": "/assets/drive/speedrop/tridoron_20.png",
+      "width": 111,
+      "height": 57,
+      "pivotX": 56,
+      "pivotY": 55
+    },
+    {
+      "index": 21,
+      "col": 3,
+      "row": 3,
+      "file": "/assets/drive/speedrop/tridoron_21.png",
+      "width": 109,
+      "height": 62,
+      "pivotX": 55,
+      "pivotY": 60
+    },
+    {
+      "index": 22,
+      "col": 4,
+      "row": 3,
+      "file": "/assets/drive/speedrop/tridoron_22.png",
+      "width": 108,
+      "height": 64,
+      "pivotX": 54,
+      "pivotY": 62
+    },
+    {
+      "index": 23,
+      "col": 5,
+      "row": 3,
+      "file": "/assets/drive/speedrop/tridoron_23.png",
+      "width": 111,
+      "height": 71,
+      "pivotX": 56,
+      "pivotY": 69
+    }
+  ],
+  "wheelFrames": [
+    {
+      "index": 0,
+      "file": "/assets/drive/speedrop/wheel_00.png",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 1,
+      "file": "/assets/drive/speedrop/wheel_01.png",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 2,
+      "file": "/assets/drive/speedrop/wheel_02.png",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 3,
+      "file": "/assets/drive/speedrop/wheel_03.png",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 4,
+      "file": "/assets/drive/speedrop/wheel_04.png",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 5,
+      "file": "/assets/drive/speedrop/wheel_05.png",
+      "width": 48,
+      "height": 48
+    }
+  ],
+  "updatedPoses": {
+    "drive_idle": {
+      "width": 43,
+      "height": 63,
+      "pivotX": 21,
+      "pivotY": 62,
+      "airborne": false
+    },
+    "drive_run": {
+      "width": 49,
+      "height": 58,
+      "pivotX": 31,
+      "pivotY": 57,
+      "airborne": false
+    },
+    "drive_dodge": {
+      "width": 64,
+      "height": 51,
+      "pivotX": 29,
+      "pivotY": 50,
+      "airborne": false
+    },
+    "drive_hurt": {
+      "width": 51,
+      "height": 56,
+      "pivotX": 12,
+      "pivotY": 55,
+      "airborne": false
+    },
+    "drive_skill_tire_koukan": {
+      "width": 40,
+      "height": 63,
+      "pivotX": 18,
+      "pivotY": 62,
+      "airborne": false
+    },
+    "drive_finisher_speedrop": {
+      "width": 65,
+      "height": 53,
+      "pivotX": 33,
+      "pivotY": 27,
+      "airborne": true
+    },
+    "drive_atk_handle_ken": {
+      "w": 53,
+      "h": 61
+    },
+    "drive_atk_door_ju": {
+      "w": 49,
+      "h": 61
+    }
+  }
+}

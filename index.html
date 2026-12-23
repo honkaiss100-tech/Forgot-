@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="th" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Pixel Rider" />
+    <meta name="theme-color" content="#0B0C10" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png?v=3" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/pwa-512x512.png?v=3" />
+    <link rel="shortcut icon" href="/favicon.ico?v=3" />
+    <link rel="icon" href="/favicon.ico?v=3" />
+    <title>Pixel Rider Heroes – เกมมาสค์ไรเดอร์พิกเซล Turn-Based RPG</title>
+    <meta
+      name="description"
+      content="เล่นฟรี Pixel Rider Heroes เกมแนว Turn-Based RPG ภาพพิกเซล 16-บิต รวมเหล่าไรเดอร์ จัดทีม 3 คน ลุยบอส Rider Chess Tower Raid และโหมดเนื้อเรื่องบนเว็บและมือถือ"
+    />
+    <meta
+      name="keywords"
+      content="Pixel Rider, Pixel Rider Heroes, เกมมาสค์ไรเดอร์, เกมไรเดอร์, เกมพิกเซล, Kamen Rider Pixel RPG, Turn-Based RPG, Rider Chess"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="th_TH" />
+    <meta property="og:site_name" content="Pixel Rider Heroes" />
+    <meta property="og:title" content="Pixel Rider Heroes – เกมมาสค์ไรเดอร์พิกเซล Turn-Based RPG" />
+    <meta
+      property="og:description"
+      content="เล่นฟรี Pixel Rider Heroes เกมแนว Turn-Based RPG ภาพพิกเซล 16-บิต รวมเหล่าไรเดอร์ จัดทีม 3 คน ลุยบอส Rider Chess Tower Raid และโหมดเนื้อเรื่องบนเว็บและมือถือ"
+    />
+    <meta property="og:image" content="/assets/og-cover.jpg?v=3" />
+    <meta property="og:image:alt" content="Pixel Rider Heroes 16-Bit Pixel Art Kamen Rider Turn-Based RPG" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pixel Rider Heroes – เกมมาสค์ไรเดอร์พิกเซล Turn-Based RPG" />
+    <meta
+      name="twitter:description"
+      content="เล่นฟรี Pixel Rider Heroes เกมแนว Turn-Based RPG ภาพพิกเซล 16-บิต รวมเหล่าไรเดอร์ จัดทีม 3 คน ลุยบอส Rider Chess Tower Raid และโหมดเนื้อเรื่องบนเว็บและมือถือ"
+    />
+    <meta name="twitter:image" content="/assets/og-cover.jpg?v=3" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Pixel Rider Heroes",
+        "alternateName": ["Pixel Rider", "เกมมาสค์ไรเดอร์พิกเซล"],
+        "applicationCategory": "Game",
+        "genre": ["Role-Playing", "Turn-Based Strategy", "Pixel Art RPG"],
+        "operatingSystem": "Web Browser, iOS, Android",
+        "inLanguage": ["th", "en"],
+        "playMode": "SinglePlayer",
+        "description": "เล่นฟรี Pixel Rider Heroes เกมแนว Turn-Based RPG ภาพพิกเซล 16-บิต รวมเหล่าไรเดอร์ จัดทีม 3 คน ลุยบอส Rider Chess Tower Raid และโหมดเนื้อเรื่องบนเว็บและมือถือ",
+        "image": "/assets/og-cover.jpg?v=3",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "THB"
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Silkscreen:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    style="background-color: #090b10; color: #f1ede4; margin: 0"
+    class="bg-[#0B0C10] text-[#F1EDE4] antialiased selection:bg-[#D4AF37]/30 selection:text-[#FDE68A]"
+  >
+    <div id="root"></div>
+    <div
+      id="boot-splash"
+      style="position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: radial-gradient(circle at 50% 42%, #111c30 0%, #090b10 68%); color: #f1ede4; font-family: 'Chakra Petch', system-ui, sans-serif; padding: 24px;"
+    >
+      <div style="font-family: 'Silkscreen', 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; letter-spacing: 0.14em; color: #facc15; text-shadow: 0 2px 0 #05070b;">
+        PIXEL RIDER
+      </div>
+      <div style="width: 210px; height: 8px; background: #0c1322; border: 2px solid #38bdf8; overflow: hidden;">
+        <div
+          style="width: 48%; height: 100%; background: linear-gradient(90deg, #ef4444, #f59e0b, #facc15, #38bdf8); animation: prBootSlide 1.1s ease-in-out infinite alternate;"
+        ></div>
+      </div>
+      <div id="boot-splash-text" style="font-size: 12px; color: #cbd5e1; letter-spacing: 0.04em;">
+        กำลังโหลดเกม...
+      </div>
+    </div>
+    <div
+      id="boot-fallback"
+      style="display: none; position: fixed; inset: 0; z-index: 10000; align-items: center; justify-content: center; padding: 24px; background: #090b10; font-family: 'Chakra Petch', system-ui, sans-serif;"
+    >
+      <div style="width: 100%; max-width: 440px; border: 2px solid #eab308; background: #121522; padding: 22px; text-align: center; box-shadow: 0 18px 48px rgba(0,0,0,0.75);">
+        <h2 style="margin: 0 0 8px; color: #fde047; font-size: 18px; font-weight: 700;">
+          กำลังเชื่อมต่อล่าช้า
+        </h2>
+        <p id="boot-fallback-msg" style="margin: 0 0 14px; color: #cbd5e1; font-size: 13px; line-height: 1.6;">
+          อาจเพิ่งมีการอัปเดตเวอร์ชันใหม่หรือสัญญาณอินเทอร์เน็ตไม่เสถียร กดปุ่มด้านล่างเพื่อล้างแคชและโหลดใหม่ (ข้อมูลเซฟของคุณจะไม่หาย)
+        </p>
+        <p id="boot-fallback-detail" style="display: none; margin: 0 0 14px; padding: 8px; background: #090c14; border: 1px solid #334155; color: #fca5a5; font-family: monospace; font-size: 11px; word-break: break-word;"></p>
+        <button
+          id="boot-retry-btn"
+          type="button"
+          style="min-height: 44px; padding: 10px 20px; background: linear-gradient(90deg, #eab308, #facc15); color: #090b10; border: none; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit;"
+        >
+          ล้างแคชและโหลดใหม่
+        </button>
+      </div>
+    </div>
+    <style>
+      @keyframes prBootSlide {
+        from { transform: translateX(-35%); }
+        to { transform: translateX(135%); }
+      }
+    </style>
+    <script>
+      (function () {
+        var RECOVER_KEY = 'pr_boot_recover_v1';
+        var recovering = false;
+
+        function isMounted() {
+          var root = document.getElementById('root');
+          return Boolean(root && root.getAttribute('data-mounted') === '1');
+        }
+
+        function hasTriedRecover() {
+          try {
+            if (window.sessionStorage.getItem(RECOVER_KEY) === '1') return true;
+          } catch (e) {}
+          return window.location.search.indexOf('_r=') !== -1;
+        }
+
+        function markRecoverTried() {
+          try {
+            window.sessionStorage.setItem(RECOVER_KEY, '1');
+          } catch (e) {}
+        }
+
+        function clearCachesAndReload() {
+          if (recovering) return;
+          recovering = true;
+          var splashText = document.getElementById('boot-splash-text');
+          if (splashText) splashText.textContent = 'กำลังอัปเดตไฟล์เวอร์ชันล่าสุด...';
+
+          var tasks = [];
+          try {
+            if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+              tasks.push(
+                navigator.serviceWorker.getRegistrations().then(function (regs) {
+                  return Promise.all(regs.map(function (r) { return r.unregister(); }));
+                }).catch(function () {})
+              );
+            }
+          } catch (e) {}
+          try {
+            if ('caches' in window && caches.keys) {
+              tasks.push(
+                caches.keys().then(function (keys) {
+                  return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+                }).catch(function () {})
+              );
+            }
+          } catch (e) {}
+
+          var done = false;
+          function go() {
+            if (done) return;
+            done = true;
+            try {
+              var url = new URL(window.location.href);
+              url.searchParams.set('_r', String(Date.now()));
+              window.location.replace(url.toString());
+            } catch (e) {
+              window.location.reload();
+            }
+          }
+
+          window.setTimeout(go, 1500);
+          Promise.all(tasks).then(go, go);
+        }
+
+        function showFallback(detail) {
+          if (isMounted()) return;
+          var splash = document.getElementById('boot-splash');
+          var box = document.getElementById('boot-fallback');
+          var detailEl = document.getElementById('boot-fallback-detail');
+          if (splash) splash.style.display = 'none';
+          if (box) box.style.display = 'flex';
+          if (detail && detailEl) {
+            detailEl.textContent = String(detail).slice(0, 240);
+            detailEl.style.display = 'block';
+          }
+        }
+
+        function handleFailure(detail, isChunkOrScript) {
+          if (isMounted()) return;
+          if ((isChunkOrScript || detail === 'timeout') && !hasTriedRecover()) {
+            markRecoverTried();
+            clearCachesAndReload();
+            return;
+          }
+          showFallback(detail && detail !== 'timeout' ? detail : '');
+        }
+
+        var retryBtn = document.getElementById('boot-retry-btn');
+        if (retryBtn) {
+          retryBtn.addEventListener('click', function () {
+            markRecoverTried();
+            clearCachesAndReload();
+          });
+        }
+
+        window.__pixelRiderClearAndReload = clearCachesAndReload;
+        window.__pixelRiderBootTimer = window.setTimeout(function () {
+          handleFailure('timeout', true);
+        }, 12000);
+
+        window.addEventListener(
+          'error',
+          function (e) {
+            if (isMounted()) return;
+            var target = e && e.target;
+            if (target && (target.tagName === 'SCRIPT' || target.tagName === 'LINK')) {
+              var src = target.src || target.href || '';
+              if (src.indexOf('fonts.googleapis.com') !== -1 || src.indexOf('fonts.gstatic.com') !== -1) {
+                return;
+              }
+              handleFailure('โหลดไฟล์ไม่สำเร็จ: ' + src, true);
+              return;
+            }
+            if (e && e.message) {
+              handleFailure(e.message, /chunk|module|import/i.test(e.message));
+            }
+          },
+          true
+        );
+
+        window.addEventListener('unhandledrejection', function (e) {
+          if (isMounted()) return;
+          var reason = e && e.reason;
+          var text = reason && reason.message ? reason.message : String(reason || '');
+          if (text) {
+            handleFailure(text, /chunk|module|import|fetch/i.test(text));
+          }
+        });
+
+        window.addEventListener('vite:preloadError', function (e) {
+          if (e && e.preventDefault) e.preventDefault();
+          handleFailure('กำลังอัปเดตไฟล์เวอร์ชันใหม่', true);
+        });
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

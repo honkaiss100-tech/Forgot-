@@ -1,0 +1,248 @@
+{
+  "character": "Kamen Rider Drive (Type Speed)",
+  "characterId": "PR-008",
+  "sourceSheet": "/assets/aistudio/IMG_3144_59deae08.png",
+  "nativeReference": "Ex-Aid (IDLE height 64px)",
+  "scaleFactor": 0.281938,
+  "scalingMethod": "nearest-neighbor",
+  "smoothing": false,
+  "removedSheetArtifacts": [
+    "Header titles & sheet border",
+    "Per-pose labels & subtitles",
+    "Ground contact shadows",
+    "HURT floating HP bar icon",
+    "FINISHER \"SPEEDROP!\" text overlay"
+  ],
+  "poses": {
+    "drive_idle": {
+      "file": "/assets/drive/poses/drive_idle.png",
+      "label": "01 IDLE (RACING READY)",
+      "width": 39,
+      "height": 64,
+      "pivotX": 21,
+      "pivotY": 63,
+      "airborne": false,
+      "sourceBox": [
+        130,
+        148,
+        278,
+        382
+      ]
+    },
+    "drive_run": {
+      "file": "/assets/drive/poses/drive_run.png",
+      "label": "02 RUN / FULL THROTTLE DASH",
+      "width": 47,
+      "height": 60,
+      "pivotX": 13,
+      "pivotY": 59,
+      "airborne": false,
+      "sourceBox": [
+        350,
+        158,
+        626,
+        384
+      ]
+    },
+    "drive_atk_handle_ken": {
+      "file": "/assets/drive/poses/drive_atk_handle_ken.png",
+      "label": "03 ATTACK 1 (HANDLE-KEN SLASH)",
+      "width": 53,
+      "height": 61,
+      "pivotX": 27,
+      "pivotY": 60,
+      "airborne": false,
+      "sourceBox": [
+        696,
+        156,
+        966,
+        386
+      ]
+    },
+    "drive_atk_door_ju": {
+      "file": "/assets/drive/poses/drive_atk_door_ju.png",
+      "label": "04 ATTACK 2 (DOOR-JU SHOT)",
+      "width": 49,
+      "height": 61,
+      "pivotX": 19,
+      "pivotY": 60,
+      "airborne": false,
+      "sourceBox": [
+        1034,
+        156,
+        1290,
+        384
+      ]
+    },
+    "drive_dodge": {
+      "file": "/assets/drive/poses/drive_dodge.png",
+      "label": "05 DASH / SPEED DRIFT",
+      "width": 54,
+      "height": 56,
+      "pivotX": 13,
+      "pivotY": 55,
+      "airborne": false,
+      "sourceBox": [
+        64,
+        478,
+        328,
+        690
+      ]
+    },
+    "drive_hurt": {
+      "file": "/assets/drive/poses/drive_hurt.png",
+      "label": "06 HURT (DAMAGE REACTION)",
+      "width": 51,
+      "height": 62,
+      "pivotX": 30,
+      "pivotY": 61,
+      "airborne": false,
+      "sourceBox": [
+        416,
+        454,
+        616,
+        690
+      ]
+    },
+    "drive_skill_tire_koukan": {
+      "file": "/assets/drive/poses/drive_skill_tire_koukan.png",
+      "label": "07 SKILL (TIRE KOUKAN)",
+      "width": 35,
+      "height": 63,
+      "pivotX": 17,
+      "pivotY": 62,
+      "airborne": false,
+      "sourceBox": [
+        704,
+        456,
+        952,
+        690
+      ]
+    },
+    "drive_finisher_speedrop": {
+      "file": "/assets/drive/poses/drive_finisher_speedrop.png",
+      "label": "08 FINISHER (SPEEDROP KICK)",
+      "width": 47,
+      "height": 55,
+      "pivotX": 24,
+      "pivotY": 28,
+      "airborne": true,
+      "sourceBox": [
+        966,
+        446,
+        1280,
+        692
+      ]
+    }
+  },
+  "vfx": {
+    "vfx_run_speed_trail": {
+      "file": "/assets/drive/vfx/vfx_run_speed_trail.png",
+      "label": "Full Throttle Red Exhaust",
+      "sourcePose": "drive_run",
+      "width": 28,
+      "height": 22,
+      "anchorDx": -37,
+      "anchorDy": -38
+    },
+    "vfx_run_tire_marks": {
+      "file": "/assets/drive/vfx/vfx_run_tire_marks.png",
+      "label": "Racing Tire Skid Marks",
+      "sourcePose": "drive_run",
+      "width": 29,
+      "height": 23,
+      "anchorDx": -38,
+      "anchorDy": -22
+    },
+    "vfx_handle_ken_arc": {
+      "file": "/assets/drive/vfx/vfx_handle_ken_arc.png",
+      "label": "Handle-Ken Red Slash Arc & Tire",
+      "sourcePose": "drive_atk_handle_ken",
+      "width": 72,
+      "height": 52,
+      "anchorDx": -29,
+      "anchorDy": -59
+    },
+    "vfx_door_ju_muzzle": {
+      "file": "/assets/drive/vfx/vfx_door_ju_muzzle.png",
+      "label": "Door-Ju Muzzle Flash & Bolt",
+      "sourcePose": "drive_atk_door_ju",
+      "width": 19,
+      "height": 19,
+      "anchorDx": 29,
+      "anchorDy": -47
+    },
+    "vfx_drift_lines": {
+      "file": "/assets/drive/vfx/vfx_drift_lines.png",
+      "label": "Drift Speed Lines",
+      "sourcePose": "drive_dodge",
+      "width": 29,
+      "height": 16,
+      "anchorDx": -28,
+      "anchorDy": -38
+    },
+    "vfx_drift_dust": {
+      "file": "/assets/drive/vfx/vfx_drift_dust.png",
+      "label": "Tire Drift Smoke",
+      "sourcePose": "drive_dodge",
+      "width": 19,
+      "height": 19,
+      "anchorDx": -29,
+      "anchorDy": -19
+    },
+    "vfx_hurt_impact": {
+      "file": "/assets/drive/vfx/vfx_hurt_impact.png",
+      "label": "Impact Burst & Dust",
+      "sourcePose": "drive_hurt",
+      "width": 16,
+      "height": 28,
+      "anchorDx": 4,
+      "anchorDy": -50
+    },
+    "vfx_hurt_dust": {
+      "file": "/assets/drive/vfx/vfx_hurt_dust.png",
+      "label": "Knockback Dust",
+      "sourcePose": "drive_hurt",
+      "width": 11,
+      "height": 10,
+      "anchorDx": -21,
+      "anchorDy": -14
+    },
+    "vfx_koukan_tire": {
+      "file": "/assets/drive/vfx/vfx_koukan_tire.png",
+      "label": "Type Speed Exchange Tire",
+      "sourcePose": "drive_skill_tire_koukan",
+      "width": 21,
+      "height": 32,
+      "anchorDx": 15,
+      "anchorDy": -46
+    },
+    "vfx_koukan_ring": {
+      "file": "/assets/drive/vfx/vfx_koukan_ring.png",
+      "label": "Tire Koukan Energy Ring",
+      "sourcePose": "drive_skill_tire_koukan",
+      "width": 44,
+      "height": 18,
+      "anchorDx": -26,
+      "anchorDy": -35
+    },
+    "vfx_speedrop_tire": {
+      "file": "/assets/drive/vfx/vfx_speedrop_tire.png",
+      "label": "Speedrop Flaming Tire",
+      "sourcePose": "drive_finisher_speedrop",
+      "width": 29,
+      "height": 35,
+      "anchorDx": 21,
+      "anchorDy": -7
+    },
+    "vfx_speedrop_ring": {
+      "file": "/assets/drive/vfx/vfx_speedrop_ring.png",
+      "label": "Speedrop Acceleration Ring",
+      "sourcePose": "drive_finisher_speedrop",
+      "width": 10,
+      "height": 20,
+      "anchorDx": -33,
+      "anchorDy": -1
+    }
+  }
+}

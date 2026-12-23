@@ -1,0 +1,437 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public-safe commander profile for a Pixel Rider player.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "provider": {
+          "type": "string",
+          "enum": ["google", "password", "guest"]
+        },
+        "commanderLevel": {
+          "type": "number"
+        },
+        "infiniteBestFloor": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "provider", "commanderLevel", "infiniteBestFloor", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Isolated PII record containing player email and auth metadata.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "updatedAt"]
+    },
+    "PlayerSaveSlot": {
+      "title": "PlayerSaveSlot",
+      "description": "Cloud save slot storing the player's Pixel Rider progression state as a native map.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "playerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "commanderLevel": {
+          "type": "number"
+        },
+        "infiniteFloor": {
+          "type": "number"
+        },
+        "saveData": {
+          "type": "object",
+          "description": "Native Firestore map of PlayerSaveState."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "playerName", "commanderLevel", "infiniteFloor", "saveData", "createdAt", "updatedAt"]
+    },
+    "OnlinePlayerSnapshot": {
+      "title": "OnlinePlayerSnapshot",
+      "description": "Public-safe competitive and social profile snapshot for Arena PvP, global leaderboards, and friend search (zero PII).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "commanderLevel": {
+          "type": "number"
+        },
+        "teamPower": {
+          "type": "number"
+        },
+        "defensePower": {
+          "type": "number"
+        },
+        "infiniteBestFloor": {
+          "type": "number"
+        },
+        "arenaRating": {
+          "type": "number"
+        },
+        "arenaWins": {
+          "type": "number"
+        },
+        "arenaLosses": {
+          "type": "number"
+        },
+        "equippedCosmeticId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "defenseTeamIds": {
+          "type": "array",
+          "description": "Up to 3 unlocked character IDs in the player's Arena defense squad."
+        },
+        "defenseUnits": {
+          "type": "array",
+          "description": "Up to 3 compact Rider stat snapshots for asynchronous Arena PvP simulation."
+        },
+        "dimensionWeeklyScore": {
+          "type": "number"
+        },
+        "raidBestScore": {
+          "type": "number"
+        },
+        "raidTotalDamage": {
+          "type": "number"
+        },
+        "towerBestFloor": {
+          "type": "number"
+        },
+        "chessPoints": {
+          "type": "number"
+        },
+        "chessWins": {
+          "type": "number"
+        },
+        "friendCode": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 24
+        },
+        "profileBio": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "profileAvatarId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "profileBannerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "profileFrameId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "profileTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "showcaseCharIds": {
+          "type": "array",
+          "description": "Up to 3 showcased Rider character IDs displayed on the player's public profile card."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "commanderLevel",
+        "teamPower",
+        "defensePower",
+        "infiniteBestFloor",
+        "arenaRating",
+        "arenaWins",
+        "arenaLosses",
+        "equippedCosmeticId",
+        "defenseTeamIds",
+        "defenseUnits",
+        "dimensionWeeklyScore",
+        "raidBestScore",
+        "raidTotalDamage",
+        "towerBestFloor",
+        "chessPoints",
+        "chessWins",
+        "friendCode",
+        "profileBio",
+        "profileAvatarId",
+        "profileBannerId",
+        "profileFrameId",
+        "profileTitle",
+        "showcaseCharIds",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FriendRequest": {
+      "title": "FriendRequest",
+      "description": "Directed friend request from fromUid to toUid using deterministic ID fromUid_toUid.",
+      "type": "object",
+      "properties": {
+        "requestId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "fromUid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "toUid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "fromName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "fromAvatarId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "fromFrameId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "fromLevel": {
+          "type": "number"
+        },
+        "fromPower": {
+          "type": "number"
+        },
+        "toName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "accepted", "rejected"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "requestId",
+        "fromUid",
+        "toUid",
+        "fromName",
+        "fromAvatarId",
+        "fromFrameId",
+        "fromLevel",
+        "fromPower",
+        "toName",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Friendship": {
+      "title": "Friendship",
+      "description": "Mutual friendship record keyed by sorted pair minUid_maxUid.",
+      "type": "object",
+      "properties": {
+        "pairId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "memberUids": {
+          "type": "array",
+          "description": "Sorted 2-element array [uidA, uidB] of mutual friends."
+        },
+        "requestId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "acceptedByUid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "pairId",
+        "memberUids",
+        "requestId",
+        "acceptedByUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "WorldRaidEvent": {
+      "title": "WorldRaidEvent",
+      "description": "Shared global co-op raid boss progress aggregated across real online players.",
+      "type": "object",
+      "properties": {
+        "eventId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "bossName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "maxHp": {
+          "type": "number"
+        },
+        "totalDamage": {
+          "type": "number"
+        },
+        "totalHits": {
+          "type": "number"
+        },
+        "lastContributorUid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "lastContributorName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "eventId",
+        "bossName",
+        "maxHp",
+        "totalDamage",
+        "totalHits",
+        "lastContributorUid",
+        "lastContributorName",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Commander profile document owned by userId."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "PII-isolated private user metadata (docId = 'info')."
+    },
+    "/users/{userId}/saves/{slotId}": {
+      "schema": { "$ref": "#/entities/PlayerSaveSlot" },
+      "description": "Player cloud save state slot (slotId = 'main')."
+    },
+    "/online_players/{userId}": {
+      "schema": { "$ref": "#/entities/OnlinePlayerSnapshot" },
+      "description": "Public-safe competitive and social profile snapshot for Arena PvP matchmaking, leaderboards, and friends."
+    },
+    "/friend_requests/{requestId}": {
+      "schema": { "$ref": "#/entities/FriendRequest" },
+      "description": "Friend request documents between players (requestId = fromUid_toUid)."
+    },
+    "/friendships/{pairId}": {
+      "schema": { "$ref": "#/entities/Friendship" },
+      "description": "Mutual friendships keyed by sorted pairId = minUid_maxUid."
+    },
+    "/world_events/{eventId}": {
+      "schema": { "$ref": "#/entities/WorldRaidEvent" },
+      "description": "Shared global co-op World Boss raid progress document (eventId = 'coop_evolto')."
+    }
+  }
+}
